@@ -1,10 +1,10 @@
 # Copyright todoo.uz. License LGPL-3.
 {
     "name": "Company Logo Watermark | Backend Background Logo",
-    # 19.0.1.0.0: the logo of the active company lies faintly in the
+    # 18.0.1.0.0: the logo of the active company lies faintly in the
     #             middle of every backend page; it follows the logo on the
     #             company form.
-    "version": "19.0.1.0.0",
+    "version": "18.0.1.0.0",
     "category": "Extra Tools",
     "summary": "Company logo watermark: the logo of the current company lies faintly in the middle "
     "of every Odoo backend page as a background; follows the company switcher, "
