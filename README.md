@@ -1,6 +1,6 @@
 # Company Logo Watermark
 
-A free Odoo 19 module: the logo of the company you are working in lies
+A free Odoo 20 module: the logo of the company you are working in lies
 faintly in the middle of every backend page.
 
 ![Company Logo Watermark](web_company_watermark/static/description/banner.png)
@@ -11,7 +11,7 @@ faintly in the middle of every backend page.
 - Very light (6% opacity), centred, 45% of the screen height; clicks go
   through it, and PDF reports, emails and the website do not carry it.
 - With the dark mode of Odoo Enterprise the logo is inverted to stay faint.
-- Odoo 19 Community and Enterprise; depends on `web` only. Nothing to
+- Odoo 20 Community and Enterprise; depends on `web` only. Nothing to
   configure.
 
 ## Installation
