@@ -1,0 +1,4 @@
+body.o_web_client::after {
+    filter: invert(1);
+    mix-blend-mode: screen;
+}

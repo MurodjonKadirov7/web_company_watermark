@@ -1,0 +1,12 @@
+// Sahifalar fonlari yopiq: logotip ularning ustida xira yotadi va
+// bosishlarni o'tkazib yuboradi; oq foni `multiply` bilan yo'qoladi.
+body.o_web_client::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: var(--o-company-watermark) center / auto 45vh no-repeat;
+    opacity: 0.06;
+    mix-blend-mode: multiply;
+    pointer-events: none;
+    z-index: 1;
+}
